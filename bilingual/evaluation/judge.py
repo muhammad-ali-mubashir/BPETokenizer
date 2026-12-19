@@ -64,9 +64,11 @@ def grade(client, row):
         reference=row["reference"],
         response=row["response"] or "(empty reply)",
     )
-    response = client.messages.parse(
+    response = client.beta.messages.parse(
         model=JUDGE_MODEL,
         max_tokens=16000,
+        betas=["server-side-fallback-2026-07-01"],
+        fallbacks="default",
         output_config={"effort": "low"},
         messages=[{"role": "user", "content": prompt}],
         output_format=Grade,
