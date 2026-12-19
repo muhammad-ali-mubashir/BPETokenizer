@@ -110,3 +110,42 @@ This file records every design decision in the project: what was decided, why, a
 ### D12. Unify all digits to ASCII
 - **Decision:** Map Arabic-Indic (U+0660–U+0669) and Extended Arabic-Indic (U+06F0–U+06F9) digits to 0–9.
 - **Why:** The PDF asks us to pick one convention. ASCII digits are the most common form in web and news Urdu, and English text uses them too.
+
+## Semester project: bilingual LM
+
+### D19. LoRA instead of full fine-tuning
+- **Decision:** Train LoRA adapters (rank 64 for CPT, 32 for SFT) on every attention and MLP projection, then merge them.
+- **Why:** Full fine-tuning of 494 M parameters with AdamW needs about 8 GB for weights, gradients and optimizer state alone, more than the 6 GB GPU. LoRA on all linear layers fits with room for 1,024-token sequences, and merged checkpoints load like the original model.
+- **Rejected:**
+  - QLoRA: 4-bit quantisation saves memory the 0.5 B model does not need and slows each step; bitsandbytes support on Windows is also patchy.
+  - Attention-only LoRA: CPT has to teach new lexical knowledge, which lives mostly in the MLPs.
+
+### D20. Re-clean the Assignment 1 corpus for CPT
+- **Decision:** Run `bilingual/data/clean_urdu.py` over the Assignment 1 splits: strip markup, URLs and e-mails, drop malformed Unicode and symbol noise, re-apply `normalize`, filter lines and documents by Urdu share, and remove exact and near-duplicates across splits.
+- **Why:** The brief asks for HTML, noise and malformed-Unicode removal and deduplication. Assignment 1 deduplicated only exact copies within the training set; near-duplicates and cross-split copies would inflate validation perplexity gains.
+- **Rejected:** A document Urdu-share threshold of 0.7. It dropped about 10% of valid Urdu Wikipedia biographies whose Latin-script names lower the share; 0.5 keeps them.
+
+### D21. FineWeb as the English replay buffer
+- **Decision:** 12,000 FineWeb `sample-10BT` documents with language score ≥ 0.95, mixed into CPT at 0–50% of tokens.
+- **Why:** FineWeb is close to Qwen's own web pre-training distribution, so replaying it anchors the existing English ability, which is what a replay buffer is for. It streams without downloading the full dataset.
+- **Rejected:** English Wikipedia: narrower in genre than the web text the model was trained on.
+
+### D22. Equal token budget across the Urdu-share ablation
+- **Decision:** All four Q1 runs (50/70/90/100% Urdu) train on the same 0.8 M tokens with identical hyperparameters and seed; only the mixture changes. Mixes take prefixes of the same shuffled streams.
+- **Why:** Changing the budget with the share would confound "more Urdu" with "more training".
+
+### D23. Pick the 70% Urdu mix for the final model
+- **Decision:** `sft-cpt70` builds on `cpt-u70`.
+- **Why:** It sits in the 20–30% English replay range the brief suggests; the Q1 ablation measures how much Urdu fluency the remaining English costs (see the report).
+
+### D24. Curated evaluation prompts written from scratch
+- **Decision:** 60 prompts in `bilingual/evaluation/prompts.jsonl` (QA, summarisation and translation, both languages), and SFT data with any word-trigram overlap removed.
+- **Why:** Prompts taken from a public dataset could already be in Qwen's pre-training data or in our SFT sources.
+
+### D25. Drop SFT examples longer than 1,024 tokens instead of truncating them
+- **Decision:** Filter before training.
+- **Why:** With loss on completions only, truncation cuts the reply, the only part that trains. Mostly long XL-Sum articles are affected.
+
+### D26. Claude as the LLM judge
+- **Decision:** `claude-opus-5-5` grades each reply on correctness, instruction following, fluency and language consistency (1–5) plus an overall 1–10, with a structured-output schema, the reference answer and the prompt.
+- **Why:** It reads Urdu well and the structured output removes parsing failures. The judge is blind to which model wrote the reply.

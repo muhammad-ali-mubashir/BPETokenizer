@@ -10,6 +10,8 @@ This repository builds a byte-level Byte-Pair Encoding (BPE) tokenizer for Urdu 
 
 The corpus and tokenizer are the inputs to Assignment 2, which trains a GPT-style model on them.
 
+The semester project (`bilingual/`) reuses the corpus to adapt Qwen2.5-0.5B into a bilingual Urdu–English assistant through continual pre-training and instruction tuning. See [docs/PROJECT.md](docs/PROJECT.md) and [report/project_report.pdf](report/project_report.pdf).
+
 ## Documentation
 
 | Document | Contents |
@@ -18,6 +20,7 @@ The corpus and tokenizer are the inputs to Assignment 2, which trains a GPT-styl
 | [docs/PLAN.md](docs/PLAN.md) | Phased implementation plan |
 | [docs/DECISION.md](docs/DECISION.md) | Every design decision, with reasons and rejected alternatives |
 | [docs/DATA_CARD.md](docs/DATA_CARD.md) | Corpus sources, licences, statistics and known biases |
+| [docs/PROJECT.md](docs/PROJECT.md) | Semester project: pipeline, data, hyperparameters, how to reproduce |
 
 ## Repository Structure
 
@@ -27,6 +30,7 @@ collection/   scrapers and dataset downloaders
 cleaning/     normalization, cleaning and train/val/test split
 tokenizer/    BPE implementation, training and corpus encoding
 analysis/     Part C analysis scripts
+bilingual/    semester project: data, CPT, SFT, evaluation, demo
 tests/        unit tests
 models/       trained tokenizer (urdu_bpe.merges)
 report/       final report
