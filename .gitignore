@@ -1,5 +1,5 @@
 venv/
-data/
+/data/
 __pycache__/
 Assignment 1 - Urdu BPE Tokenizer from Scratch.pdf
-runs/
+/runs/
