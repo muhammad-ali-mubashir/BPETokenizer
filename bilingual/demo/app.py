@@ -61,7 +61,6 @@ def build_app(model, tokenizer):
 
     return gr.ChatInterface(
         respond,
-        type="messages",
         title="Urdu–English Chat (Qwen2.5-0.5B + CPT + SFT)",
         description="A 0.5B bilingual assistant. Ask in Urdu or English; it replies in the same language unless you ask for a translation.",
         examples=[[example, 0.0, 256] for example in EXAMPLES],
@@ -69,7 +68,6 @@ def build_app(model, tokenizer):
             gr.Slider(0.0, 1.2, value=0.0, step=0.1, label="Temperature (0 = greedy)"),
             gr.Slider(32, 512, value=256, step=32, label="Max new tokens"),
         ],
-        rtl=False,
     )
 
 
