@@ -149,3 +149,11 @@ This file records every design decision in the project: what was decided, why, a
 ### D26. Claude as the LLM judge
 - **Decision:** `claude-opus-5-5` grades each reply on correctness, instruction following, fluency and language consistency (1–5) plus an overall 1–10, with a structured-output schema, the reference answer and the prompt.
 - **Why:** It reads Urdu well and the structured output removes parsing failures. The judge is blind to which model wrote the reply.
+
+### D27. Train the ChatML token embeddings during SFT
+- **Decision:** Make the `<|im_start|>` and `<|im_end|>` embedding rows trainable (`trainable_token_indices`) alongside the SFT LoRA adapters.
+- **Why:** The first SFT models never stopped: every evaluation reply ran to the 256-token cap and looped, so 65–75% were flagged repetitive. The base model gives `<|im_end|>` about 1e-9 probability at the end of a reply (18–22 nats of loss); one stop token per example was not enough for LoRA on the projections to overcome that in 188 steps (still 9–11 nats, P ≈ 2e-4). Training the token row directly moves its (tied) output logit. In a 20-step pilot the held-out stop probability rose from 2e-4 to 7.5e-3. After full retraining, repetitive replies fell from 75% to 0% (`sft-direct`) and from 65% to 1.7% (`sft-cpt70`), and only 1–2 of 60 replies reach the length cap.
+- **Rejected:**
+  - A stronger `repetition_penalty` or `no_repeat_ngram_size`: hides the loop but the model still never ends its reply.
+  - Training the whole embedding matrix: 136 M extra parameters, and updates every token's output logit.
+  - Ending replies with `<|endoftext|>` instead: breaks the ChatML format shared with Qwen-Instruct.

@@ -29,7 +29,7 @@ val streams ──perplexity / english_bench──► results/*.json ──plots
 | `bilingual/data/build_cpt.py` | Tokenizes each language once into a flat EOS-separated stream; cuts packed 1,024-token mixes at a given token budget and Urdu share from stream prefixes |
 | `bilingual/data/build_sft.py` | Curates and formats the bilingual SFT set (ChatML prompt/completion), decontaminated against the evaluation prompts |
 | `bilingual/training/cpt.py` | LoRA CPT with `transformers.Trainer`; logs Urdu and English validation loss separately |
-| `bilingual/training/sft.py` | LoRA SFT with `trl.SFTTrainer`, completion-only loss, `<|im_end|>` as EOS |
+| `bilingual/training/sft.py` | LoRA SFT with `trl.SFTTrainer`, completion-only loss, `<|im_end|>` as EOS, trainable ChatML token embeddings |
 | `bilingual/evaluation/*` | Perplexity, English multiple-choice retention, generation, automatic metrics, LLM-as-a-judge, plots |
 | `bilingual/demo/app.py` | Gradio streaming chat demo |
 | `bilingual/hub/push.py` | Uploads adapter + merged checkpoint with a model card |
@@ -106,6 +106,7 @@ that: each CPT run sees 0.8 M tokens (98 optimizer steps of 8 × 1,024 tokens) a
 |---|---|---|
 | Method | LoRA on all attention + MLP projections | LoRA on all attention + MLP projections |
 | Rank / alpha / dropout | 64 / 128 / 0.05 (35.2 M trainable params) | 32 / 64 / 0.05 (17.6 M) |
+| Trainable tokens | none | `<|im_start|>`, `<|im_end|>` embedding rows (tied with the LM head) |
 | Sequence | packed 1,024-token blocks, EOS between documents | ChatML conversation, ≤ 1,024 tokens, loss on assistant tokens only |
 | Batch | 1 × 8 accumulation = 8,192 tokens/step | 1 × 16 accumulation = 16 conversations/step |
 | Optimiser | AdamW, lr 2e-4, cosine, 5% warm-up | AdamW, lr 2e-4, cosine, 5% warm-up, 1 epoch |
