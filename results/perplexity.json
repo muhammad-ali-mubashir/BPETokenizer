@@ -1,0 +1,82 @@
+{
+  "qwen-base": {
+    "urdu": {
+      "loss": 2.6275,
+      "perplexity": 13.84
+    },
+    "english": {
+      "loss": 3.055,
+      "perplexity": 21.222
+    }
+  },
+  "qwen-instruct": {
+    "urdu": {
+      "loss": 2.6905,
+      "perplexity": 14.739
+    },
+    "english": {
+      "loss": 3.1195,
+      "perplexity": 22.635
+    }
+  },
+  "cpt-u50": {
+    "urdu": {
+      "loss": 2.2967,
+      "perplexity": 9.941
+    },
+    "english": {
+      "loss": 3.0514,
+      "perplexity": 21.146
+    }
+  },
+  "cpt-u70": {
+    "urdu": {
+      "loss": 2.2478,
+      "perplexity": 9.467
+    },
+    "english": {
+      "loss": 3.0569,
+      "perplexity": 21.262
+    }
+  },
+  "cpt-u90": {
+    "urdu": {
+      "loss": 2.1983,
+      "perplexity": 9.01
+    },
+    "english": {
+      "loss": 3.0707,
+      "perplexity": 21.557
+    }
+  },
+  "cpt-u100": {
+    "urdu": {
+      "loss": 2.1767,
+      "perplexity": 8.817
+    },
+    "english": {
+      "loss": 3.099,
+      "perplexity": 22.177
+    }
+  },
+  "sft-direct": {
+    "urdu": {
+      "loss": 2.5144,
+      "perplexity": 12.359
+    },
+    "english": {
+      "loss": 3.0943,
+      "perplexity": 22.072
+    }
+  },
+  "sft-cpt70": {
+    "urdu": {
+      "loss": 2.2718,
+      "perplexity": 9.696
+    },
+    "english": {
+      "loss": 3.0882,
+      "perplexity": 21.937
+    }
+  }
+}

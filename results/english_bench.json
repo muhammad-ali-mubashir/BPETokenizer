@@ -1,0 +1,34 @@
+{
+  "qwen-base": {
+    "arc_easy": 0.555,
+    "hellaswag": 0.525
+  },
+  "qwen-instruct": {
+    "arc_easy": 0.575,
+    "hellaswag": 0.48
+  },
+  "cpt-u50": {
+    "arc_easy": 0.56,
+    "hellaswag": 0.495
+  },
+  "cpt-u70": {
+    "arc_easy": 0.555,
+    "hellaswag": 0.525
+  },
+  "cpt-u90": {
+    "arc_easy": 0.56,
+    "hellaswag": 0.495
+  },
+  "cpt-u100": {
+    "arc_easy": 0.565,
+    "hellaswag": 0.505
+  },
+  "sft-direct": {
+    "arc_easy": 0.635,
+    "hellaswag": 0.505
+  },
+  "sft-cpt70": {
+    "arc_easy": 0.66,
+    "hellaswag": 0.51
+  }
+}

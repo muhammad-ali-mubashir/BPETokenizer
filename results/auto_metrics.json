@@ -1,0 +1,198 @@
+{
+  "qwen-base": {
+    "all": {
+      "n": 60,
+      "language_consistency": 0.717,
+      "code_switched": 0.183,
+      "repetitive": 0.367,
+      "empty": 0.0,
+      "chrf": 12.96
+    },
+    "qa": {
+      "n": 24,
+      "language_consistency": 0.792,
+      "code_switched": 0.167,
+      "repetitive": 0.458,
+      "empty": 0.0
+    },
+    "reply_ur": {
+      "n": 30,
+      "language_consistency": 0.467,
+      "code_switched": 0.3,
+      "repetitive": 0.433,
+      "empty": 0.0,
+      "chrf": 4.71
+    },
+    "reply_en": {
+      "n": 30,
+      "language_consistency": 0.967,
+      "code_switched": 0.067,
+      "repetitive": 0.3,
+      "empty": 0.0,
+      "chrf": 19.06
+    },
+    "summarization": {
+      "n": 16,
+      "language_consistency": 0.688,
+      "code_switched": 0.062,
+      "repetitive": 0.062,
+      "empty": 0.0,
+      "chrf": 18.08
+    },
+    "translation": {
+      "n": 20,
+      "language_consistency": 0.65,
+      "code_switched": 0.3,
+      "repetitive": 0.5,
+      "empty": 0.0,
+      "chrf": 5.13
+    }
+  },
+  "qwen-instruct": {
+    "all": {
+      "n": 60,
+      "language_consistency": 0.75,
+      "code_switched": 0.05,
+      "repetitive": 0.017,
+      "empty": 0.0,
+      "chrf": 16.4
+    },
+    "qa": {
+      "n": 24,
+      "language_consistency": 0.917,
+      "code_switched": 0.0,
+      "repetitive": 0.042,
+      "empty": 0.0
+    },
+    "reply_ur": {
+      "n": 30,
+      "language_consistency": 0.5,
+      "code_switched": 0.0,
+      "repetitive": 0.033,
+      "empty": 0.0,
+      "chrf": 1.27
+    },
+    "reply_en": {
+      "n": 30,
+      "language_consistency": 1.0,
+      "code_switched": 0.1,
+      "repetitive": 0.0,
+      "empty": 0.0,
+      "chrf": 32.27
+    },
+    "summarization": {
+      "n": 16,
+      "language_consistency": 0.5,
+      "code_switched": 0.0,
+      "repetitive": 0.0,
+      "empty": 0.0,
+      "chrf": 17.85
+    },
+    "translation": {
+      "n": 20,
+      "language_consistency": 0.75,
+      "code_switched": 0.15,
+      "repetitive": 0.0,
+      "empty": 0.0,
+      "chrf": 11.27
+    }
+  },
+  "sft-direct": {
+    "all": {
+      "n": 60,
+      "language_consistency": 1.0,
+      "code_switched": 0.017,
+      "repetitive": 0.0,
+      "empty": 0.0,
+      "chrf": 27.74
+    },
+    "qa": {
+      "n": 24,
+      "language_consistency": 1.0,
+      "code_switched": 0.042,
+      "repetitive": 0.0,
+      "empty": 0.0
+    },
+    "reply_ur": {
+      "n": 30,
+      "language_consistency": 1.0,
+      "code_switched": 0.033,
+      "repetitive": 0.0,
+      "empty": 0.0,
+      "chrf": 19.88
+    },
+    "reply_en": {
+      "n": 30,
+      "language_consistency": 1.0,
+      "code_switched": 0.0,
+      "repetitive": 0.0,
+      "empty": 0.0,
+      "chrf": 34.1
+    },
+    "summarization": {
+      "n": 16,
+      "language_consistency": 1.0,
+      "code_switched": 0.0,
+      "repetitive": 0.0,
+      "empty": 0.0,
+      "chrf": 30.51
+    },
+    "translation": {
+      "n": 20,
+      "language_consistency": 1.0,
+      "code_switched": 0.0,
+      "repetitive": 0.0,
+      "empty": 0.0,
+      "chrf": 17.82
+    }
+  },
+  "sft-cpt70": {
+    "all": {
+      "n": 60,
+      "language_consistency": 1.0,
+      "code_switched": 0.017,
+      "repetitive": 0.017,
+      "empty": 0.0,
+      "chrf": 29.69
+    },
+    "qa": {
+      "n": 24,
+      "language_consistency": 1.0,
+      "code_switched": 0.042,
+      "repetitive": 0.042,
+      "empty": 0.0
+    },
+    "reply_ur": {
+      "n": 30,
+      "language_consistency": 1.0,
+      "code_switched": 0.033,
+      "repetitive": 0.0,
+      "empty": 0.0,
+      "chrf": 28.77
+    },
+    "reply_en": {
+      "n": 30,
+      "language_consistency": 1.0,
+      "code_switched": 0.0,
+      "repetitive": 0.033,
+      "empty": 0.0,
+      "chrf": 30.45
+    },
+    "summarization": {
+      "n": 16,
+      "language_consistency": 1.0,
+      "code_switched": 0.0,
+      "repetitive": 0.0,
+      "empty": 0.0,
+      "chrf": 33.09
+    },
+    "translation": {
+      "n": 20,
+      "language_consistency": 1.0,
+      "code_switched": 0.0,
+      "repetitive": 0.0,
+      "empty": 0.0,
+      "chrf": 17.57
+    }
+  }
+}
