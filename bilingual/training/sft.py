@@ -11,6 +11,7 @@ from bilingual.config import SEED, SFT
 from bilingual.training.common import load_model, load_tokenizer, lora_config, save_run
 
 CHATML_END = "<|im_end|>"
+CHATML_TOKENS = ["<|im_start|>", CHATML_END]
 
 
 def chat_length(tokenizer, row):
@@ -40,7 +41,10 @@ def main():
     data["val"] = data["val"].select(range(min(args.eval_examples, len(data["val"]))))
     if args.limit:
         data["train"] = data["train"].shuffle(seed=SEED).select(range(min(args.limit, len(data["train"]))))
-    model = get_peft_model(load_model(args.model), lora_config(args.rank))
+    chatml_ids = tokenizer.convert_tokens_to_ids(CHATML_TOKENS)
+    model = get_peft_model(load_model(args.model), lora_config(args.rank, chatml_ids))
+    # TRL's fused loss reads lm_head.bias, which PEFT's trainable-token wrapper does not expose; Qwen's tied head has none.
+    model.get_output_embeddings().bias = None
     model.print_trainable_parameters()
 
     config = SFTConfig(

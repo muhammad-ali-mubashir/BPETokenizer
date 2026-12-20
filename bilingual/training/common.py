@@ -8,8 +8,15 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 LORA_TARGETS = ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
 
 
-def lora_config(rank):
-    return LoraConfig(r=rank, lora_alpha=2 * rank, lora_dropout=0.05, target_modules=LORA_TARGETS, task_type="CAUSAL_LM")
+def lora_config(rank, trainable_token_ids=None):
+    return LoraConfig(
+        r=rank,
+        lora_alpha=2 * rank,
+        lora_dropout=0.05,
+        target_modules=LORA_TARGETS,
+        trainable_token_indices=trainable_token_ids,
+        task_type="CAUSAL_LM",
+    )
 
 
 def load_model(name):
