@@ -2,6 +2,14 @@
 
 CS 417 Large Language Models, NUST SEECS, Spring 2026.
 
+**Team**
+
+| Name | CMS ID |
+|---|---|
+| M. Ali Mubashir | 461155 |
+| Rohail Najmi | 481893 |
+| Hasaan Hameed | 454987 |
+
 The repository has two parts that share one Urdu corpus:
 
 1. **Assignment 1: Urdu BPE tokenizer.** It contains a 1.3 GB cleaned Urdu corpus and a byte-level BPE tokenizer

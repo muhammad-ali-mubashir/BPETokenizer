@@ -13,9 +13,12 @@ import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer, TextIteratorStreamer
 
 from bilingual.config import RUNS, SYSTEM_PROMPT
+from bilingual.demo.theme import FOOTER, HEADER, PLACEHOLDER, THEME, css
 from bilingual.evaluation.generate import STOP_TOKENS
 
-DEFAULT_MODEL = str(RUNS / "sft-cpt70" / "merged")
+LOCAL_MODEL = RUNS / "sft-cpt70" / "merged"
+# Use the checkpoint trained here if there is one, else the published copy.
+DEFAULT_MODEL = str(LOCAL_MODEL) if LOCAL_MODEL.exists() else "bowserrx/qwen2.5-0.5b-urdu-english"
 EXAMPLES = [
     "پاکستان کے شمالی علاقوں کی سیر کے لیے تین مشورے دیں۔",
     "Translate into Urdu: Education is the key to a better future.",
@@ -31,8 +34,15 @@ def load(name):
     return model, AutoTokenizer.from_pretrained(name)
 
 
+def text_of(content):
+    """Gradio passes past turns as a list of typed parts; the chat template needs plain text."""
+    if isinstance(content, str):
+        return content
+    return "".join(part.get("text", "") for part in content)
+
+
 def as_messages(message, history):
-    turns = [{"role": turn["role"], "content": turn["content"]} for turn in history]
+    turns = [{"role": turn["role"], "content": text_of(turn["content"])} for turn in history]
     return [{"role": "system", "content": SYSTEM_PROMPT}, *turns, {"role": "user", "content": message}]
 
 
@@ -59,16 +69,32 @@ def build_app(model, tokenizer):
             reply += piece
             yield reply
 
-    return gr.ChatInterface(
-        respond,
-        title="Urdu–English Chat (Qwen2.5-0.5B + CPT + SFT)",
-        description="A 0.5B bilingual assistant. Ask in Urdu or English; it replies in the same language unless you ask for a translation.",
-        examples=[[example, 0.0, 256] for example in EXAMPLES],
-        additional_inputs=[
-            gr.Slider(0.0, 1.2, value=0.0, step=0.1, label="Temperature (0 = greedy)"),
-            gr.Slider(32, 512, value=256, step=32, label="Max new tokens"),
-        ],
-    )
+    return build_ui(respond)
+
+
+def build_ui(respond):
+    with gr.Blocks(title="Urdu–English Chat", fill_width=False) as app:
+        gr.HTML(HEADER)
+        textbox = gr.Textbox(
+            placeholder="یہاں لکھیں  ·  Write here in Urdu or English", show_label=False, submit_btn=True, render=False
+        )
+        gr.ChatInterface(
+            respond,
+            chatbot=gr.Chatbot(
+                elem_id="chat", show_label=False, height=520, placeholder=PLACEHOLDER,
+            ),
+            textbox=textbox,
+            additional_inputs=[
+                gr.Slider(0.0, 1.2, value=0.0, step=0.1, label="Temperature (0 gives the same answer every time)", render=False),
+                gr.Slider(32, 512, value=256, step=32, label="Longest reply, in tokens", render=False),
+            ],
+            additional_inputs_accordion=gr.Accordion("Reply settings", open=False, render=False),
+        )
+        with gr.Row(elem_id="examples", equal_height=True):
+            for example in EXAMPLES:
+                gr.Button(example, min_width=300).click(lambda text=example: text, outputs=textbox)
+        gr.HTML(FOOTER)
+    return app
 
 
 def main():
@@ -77,7 +103,8 @@ def main():
     parser.add_argument("--port", type=int, default=7860)
     parser.add_argument("--share", action="store_true")
     args = parser.parse_args()
-    build_app(*load(args.model)).launch(server_port=args.port, share=args.share)
+    app = build_app(*load(args.model))
+    app.launch(server_port=args.port, share=args.share, theme=THEME, css=css())
 
 
 if __name__ == "__main__":
