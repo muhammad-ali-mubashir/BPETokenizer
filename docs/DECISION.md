@@ -147,8 +147,9 @@ This file records every design decision in the project: what was decided, why, a
 - **Why:** With loss on completions only, truncation cuts the reply, the only part that trains. Mostly long XL-Sum articles are affected.
 
 ### D26. Claude as the LLM judge
-- **Decision:** `claude-opus-5-5` grades each reply on correctness, instruction following, fluency and language consistency (1–5) plus an overall 1–10, with a structured-output schema, the reference answer and the prompt.
-- **Why:** It reads Urdu well and the structured output removes parsing failures. The judge is blind to which model wrote the reply.
+- **Decision:** Claude grades each reply on correctness, instruction following, fluency and language consistency (1-5) plus an overall 1-10, against the prompt and a reference answer. It does not see model names.
+- **As run:** The reported scores were given by Claude Sonnet 5.6 in an interactive session, not by `bilingual/evaluation/judge.py` (which targets `claude-opus-5-5` through the API and was not run). Reply order was shuffled per prompt, the four replies to a prompt were seen together, replies over 500 characters were graded on their first 500, and no written rationales were kept. The judge had seen the automatic metrics and a few `sft-cpt70` replies beforehand.
+- **Why:** It reads Urdu and needs no separate API key.
 
 ### D27. Train the ChatML token embeddings during SFT
 - **Decision:** Make the `<|im_start|>` and `<|im_end|>` embedding rows trainable (`trainable_token_indices`) alongside the SFT LoRA adapters.

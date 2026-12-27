@@ -1,0 +1,2650 @@
+{
+  "sft-direct": {
+    "qa-ur-01": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 3,
+        "fluency": 2,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "qa-ur-02": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 3,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "qa-ur-03": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "qa-ur-04": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "qa-ur-05": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 4,
+        "language_consistency": 4,
+        "overall": 1
+      }
+    },
+    "qa-ur-06": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "qa-ur-07": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "qa-ur-08": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "qa-ur-09": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "qa-ur-10": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "qa-ur-11": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "qa-ur-12": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "qa-en-01": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 9
+      }
+    },
+    "qa-en-02": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 10
+      }
+    },
+    "qa-en-03": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 4,
+        "fluency": 3,
+        "language_consistency": 3,
+        "overall": 7
+      }
+    },
+    "qa-en-04": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 3,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 3
+      }
+    },
+    "qa-en-05": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "qa-en-06": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 10
+      }
+    },
+    "qa-en-07": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 4,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 7
+      }
+    },
+    "qa-en-08": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 4,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 3
+      }
+    },
+    "qa-en-09": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 9
+      }
+    },
+    "qa-en-10": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 3,
+        "instruction_following": 3,
+        "fluency": 4,
+        "language_consistency": 4,
+        "overall": 6
+      }
+    },
+    "qa-en-11": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 3,
+        "instruction_following": 3,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 5
+      }
+    },
+    "qa-en-12": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 3,
+        "instruction_following": 3,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 4
+      }
+    },
+    "sum-ur-01": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 3,
+        "instruction_following": 3,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 3
+      }
+    },
+    "sum-ur-02": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 2
+      }
+    },
+    "sum-ur-03": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 4,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "sum-ur-04": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 4,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "sum-ur-05": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "sum-ur-06": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "sum-ur-07": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 4,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "sum-ur-08": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "sum-en-01": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 4,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 8
+      }
+    },
+    "sum-en-02": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 4,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 7
+      }
+    },
+    "sum-en-03": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 8
+      }
+    },
+    "sum-en-04": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 3,
+        "instruction_following": 3,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 5
+      }
+    },
+    "sum-en-05": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 3,
+        "instruction_following": 4,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 6
+      }
+    },
+    "sum-en-06": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 5,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 7
+      }
+    },
+    "sum-en-07": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 9
+      }
+    },
+    "sum-en-08": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 3,
+        "instruction_following": 3,
+        "fluency": 4,
+        "language_consistency": 4,
+        "overall": 6
+      }
+    },
+    "tr-enur-01": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-02": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-03": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-04": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-05": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-06": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "tr-enur-07": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-08": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-09": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-10": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-uren-01": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 3,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 3
+      }
+    },
+    "tr-uren-02": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 2
+      }
+    },
+    "tr-uren-03": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 3
+      }
+    },
+    "tr-uren-04": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 3,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 3
+      }
+    },
+    "tr-uren-05": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 2
+      }
+    },
+    "tr-uren-06": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 3,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 3
+      }
+    },
+    "tr-uren-07": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 9
+      }
+    },
+    "tr-uren-08": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 1
+      }
+    },
+    "tr-uren-09": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 4,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "tr-uren-10": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 4,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    }
+  },
+  "qwen-instruct": {
+    "qa-ur-01": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "qa-ur-02": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "qa-ur-03": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 1,
+        "overall": 1
+      }
+    },
+    "qa-ur-04": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "qa-ur-05": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 4,
+        "language_consistency": 4,
+        "overall": 1
+      }
+    },
+    "qa-ur-06": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 1
+      }
+    },
+    "qa-ur-07": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "qa-ur-08": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "qa-ur-09": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "qa-ur-10": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "qa-ur-11": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "qa-ur-12": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "qa-en-01": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 9
+      }
+    },
+    "qa-en-02": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 10
+      }
+    },
+    "qa-en-03": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 4,
+        "language_consistency": 4,
+        "overall": 1
+      }
+    },
+    "qa-en-04": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "qa-en-05": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 3
+      }
+    },
+    "qa-en-06": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 10
+      }
+    },
+    "qa-en-07": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 5,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 7
+      }
+    },
+    "qa-en-08": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 10
+      }
+    },
+    "qa-en-09": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 10
+      }
+    },
+    "qa-en-10": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 4,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 8
+      }
+    },
+    "qa-en-11": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 10
+      }
+    },
+    "qa-en-12": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 3
+      }
+    },
+    "sum-ur-01": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "sum-ur-02": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "sum-ur-03": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "sum-ur-04": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "sum-ur-05": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "sum-ur-06": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "sum-ur-07": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "sum-ur-08": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "sum-en-01": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 9
+      }
+    },
+    "sum-en-02": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 4,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 8
+      }
+    },
+    "sum-en-03": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 4,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 8
+      }
+    },
+    "sum-en-04": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 4,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 8
+      }
+    },
+    "sum-en-05": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 5,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 8
+      }
+    },
+    "sum-en-06": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 4,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 8
+      }
+    },
+    "sum-en-07": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 4,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 8
+      }
+    },
+    "sum-en-08": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 4,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 8
+      }
+    },
+    "tr-enur-01": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-02": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-03": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-04": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-05": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-06": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 5,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 9
+      }
+    },
+    "tr-enur-07": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 5,
+        "language_consistency": 1,
+        "overall": 2
+      }
+    },
+    "tr-enur-08": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 5,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 9
+      }
+    },
+    "tr-enur-09": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 3,
+        "instruction_following": 3,
+        "fluency": 5,
+        "language_consistency": 2,
+        "overall": 4
+      }
+    },
+    "tr-enur-10": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 5,
+        "language_consistency": 1,
+        "overall": 2
+      }
+    },
+    "tr-uren-01": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "tr-uren-02": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 3,
+        "language_consistency": 3,
+        "overall": 2
+      }
+    },
+    "tr-uren-03": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 2
+      }
+    },
+    "tr-uren-04": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 3,
+        "instruction_following": 3,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 4
+      }
+    },
+    "tr-uren-05": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "tr-uren-06": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 3
+      }
+    },
+    "tr-uren-07": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "tr-uren-08": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "tr-uren-09": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 3,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "tr-uren-10": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    }
+  },
+  "sft-cpt70": {
+    "qa-ur-01": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 3,
+        "fluency": 2,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "qa-ur-02": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 3,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "qa-ur-03": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "qa-ur-04": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 3,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 3
+      }
+    },
+    "qa-ur-05": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "qa-ur-06": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "qa-ur-07": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "qa-ur-08": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "qa-ur-09": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 3,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "qa-ur-10": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "qa-ur-11": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 3,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "qa-ur-12": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "qa-en-01": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 9
+      }
+    },
+    "qa-en-02": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 10
+      }
+    },
+    "qa-en-03": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "qa-en-04": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 3,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 3
+      }
+    },
+    "qa-en-05": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "qa-en-06": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 10
+      }
+    },
+    "qa-en-07": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 5,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 8
+      }
+    },
+    "qa-en-08": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 4,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "qa-en-09": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 9
+      }
+    },
+    "qa-en-10": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 4,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 8
+      }
+    },
+    "qa-en-11": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 3,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 6
+      }
+    },
+    "qa-en-12": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "sum-ur-01": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 3,
+        "instruction_following": 3,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 3
+      }
+    },
+    "sum-ur-02": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 5,
+        "language_consistency": 5,
+        "overall": 2
+      }
+    },
+    "sum-ur-03": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "sum-ur-04": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "sum-ur-05": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 4,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "sum-ur-06": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "sum-ur-07": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 3,
+        "instruction_following": 2,
+        "fluency": 4,
+        "language_consistency": 4,
+        "overall": 3
+      }
+    },
+    "sum-ur-08": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 3,
+        "instruction_following": 3,
+        "fluency": 4,
+        "language_consistency": 4,
+        "overall": 3
+      }
+    },
+    "sum-en-01": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 5,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 8
+      }
+    },
+    "sum-en-02": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 4,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 6
+      }
+    },
+    "sum-en-03": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 4,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 8
+      }
+    },
+    "sum-en-04": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 9
+      }
+    },
+    "sum-en-05": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "sum-en-06": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 5,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 7
+      }
+    },
+    "sum-en-07": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 3,
+        "instruction_following": 3,
+        "fluency": 4,
+        "language_consistency": 4,
+        "overall": 6
+      }
+    },
+    "sum-en-08": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 4,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 7
+      }
+    },
+    "tr-enur-01": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-02": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "tr-enur-03": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-04": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "tr-enur-05": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-06": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-07": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-08": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-09": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-10": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-uren-01": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 3
+      }
+    },
+    "tr-uren-02": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 2
+      }
+    },
+    "tr-uren-03": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 3,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 3
+      }
+    },
+    "tr-uren-04": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 3
+      }
+    },
+    "tr-uren-05": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 2
+      }
+    },
+    "tr-uren-06": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 2,
+        "instruction_following": 2,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 3
+      }
+    },
+    "tr-uren-07": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 3,
+        "instruction_following": 3,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 4
+      }
+    },
+    "tr-uren-08": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 1
+      }
+    },
+    "tr-uren-09": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 4,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "tr-uren-10": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 4,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    }
+  },
+  "qwen-base": {
+    "qa-ur-01": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "qa-ur-02": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "qa-ur-03": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 1,
+        "overall": 1
+      }
+    },
+    "qa-ur-04": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 1,
+        "overall": 1
+      }
+    },
+    "qa-ur-05": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 1,
+        "overall": 1
+      }
+    },
+    "qa-ur-06": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 1,
+        "overall": 1
+      }
+    },
+    "qa-ur-07": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "qa-ur-08": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 1,
+        "overall": 1
+      }
+    },
+    "qa-ur-09": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 1,
+        "overall": 1
+      }
+    },
+    "qa-ur-10": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 1,
+        "overall": 1
+      }
+    },
+    "qa-ur-11": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 1,
+        "overall": 1
+      }
+    },
+    "qa-ur-12": {
+      "task": "qa",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 1,
+        "overall": 1
+      }
+    },
+    "qa-en-01": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 8
+      }
+    },
+    "qa-en-02": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 4,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 7
+      }
+    },
+    "qa-en-03": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 9
+      }
+    },
+    "qa-en-04": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "qa-en-05": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 3,
+        "instruction_following": 3,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 4
+      }
+    },
+    "qa-en-06": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 3,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 5
+      }
+    },
+    "qa-en-07": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 4,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 6
+      }
+    },
+    "qa-en-08": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 9
+      }
+    },
+    "qa-en-09": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 5,
+        "fluency": 3,
+        "language_consistency": 3,
+        "overall": 7
+      }
+    },
+    "qa-en-10": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 4,
+        "fluency": 3,
+        "language_consistency": 3,
+        "overall": 7
+      }
+    },
+    "qa-en-11": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 4,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 7
+      }
+    },
+    "qa-en-12": {
+      "task": "qa",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 4,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 6
+      }
+    },
+    "sum-ur-01": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "sum-ur-02": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "sum-ur-03": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "sum-ur-04": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "sum-ur-05": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 1,
+        "overall": 1
+      }
+    },
+    "sum-ur-06": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "sum-ur-07": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "sum-ur-08": {
+      "task": "summarization",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "sum-en-01": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 4,
+        "fluency": 3,
+        "language_consistency": 3,
+        "overall": 7
+      }
+    },
+    "sum-en-02": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 3,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 7
+      }
+    },
+    "sum-en-03": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 3,
+        "instruction_following": 4,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 7
+      }
+    },
+    "sum-en-04": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 5,
+        "instruction_following": 4,
+        "fluency": 3,
+        "language_consistency": 3,
+        "overall": 7
+      }
+    },
+    "sum-en-05": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 4,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 8
+      }
+    },
+    "sum-en-06": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 3,
+        "instruction_following": 3,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 5
+      }
+    },
+    "sum-en-07": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 3,
+        "instruction_following": 4,
+        "fluency": 3,
+        "language_consistency": 3,
+        "overall": 5
+      }
+    },
+    "sum-en-08": {
+      "task": "summarization",
+      "language": "en",
+      "grade": {
+        "correctness": 4,
+        "instruction_following": 4,
+        "fluency": 4,
+        "language_consistency": 5,
+        "overall": 6
+      }
+    },
+    "tr-enur-01": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "tr-enur-02": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-03": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "tr-enur-04": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "tr-enur-05": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "tr-enur-06": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 2,
+        "overall": 2
+      }
+    },
+    "tr-enur-07": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 5,
+        "language_consistency": 1,
+        "overall": 2
+      }
+    },
+    "tr-enur-08": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-enur-09": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 2
+      }
+    },
+    "tr-enur-10": {
+      "task": "translation",
+      "language": "ur",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 2,
+        "overall": 2
+      }
+    },
+    "tr-uren-01": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 2
+      }
+    },
+    "tr-uren-02": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "tr-uren-03": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 3,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "tr-uren-04": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 2,
+        "fluency": 3,
+        "language_consistency": 3,
+        "overall": 1
+      }
+    },
+    "tr-uren-05": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-uren-06": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 3,
+        "language_consistency": 4,
+        "overall": 1
+      }
+    },
+    "tr-uren-07": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    },
+    "tr-uren-08": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 1,
+        "overall": 1
+      }
+    },
+    "tr-uren-09": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 4,
+        "fluency": 2,
+        "language_consistency": 2,
+        "overall": 2
+      }
+    },
+    "tr-uren-10": {
+      "task": "translation",
+      "language": "en",
+      "grade": {
+        "correctness": 1,
+        "instruction_following": 1,
+        "fluency": 1,
+        "language_consistency": 2,
+        "overall": 1
+      }
+    }
+  }
+}

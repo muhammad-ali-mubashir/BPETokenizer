@@ -1,0 +1,202 @@
+{
+  "sft-direct": {
+    "all": {
+      "n": 60,
+      "correctness": 2.18,
+      "instruction_following": 2.45,
+      "fluency": 3.25,
+      "language_consistency": 3.83,
+      "overall": 3.38
+    },
+    "qa": {
+      "n": 24,
+      "correctness": 2.33,
+      "instruction_following": 2.67,
+      "fluency": 3.21,
+      "language_consistency": 3.83,
+      "overall": 3.79
+    },
+    "reply_ur": {
+      "n": 30,
+      "correctness": 1.27,
+      "instruction_following": 1.5,
+      "fluency": 2.57,
+      "language_consistency": 3.1,
+      "overall": 1.4
+    },
+    "reply_en": {
+      "n": 30,
+      "correctness": 3.1,
+      "instruction_following": 3.4,
+      "fluency": 3.93,
+      "language_consistency": 4.57,
+      "overall": 5.37
+    },
+    "summarization": {
+      "n": 16,
+      "correctness": 2.94,
+      "instruction_following": 3.12,
+      "fluency": 3.69,
+      "language_consistency": 4.38,
+      "overall": 4.5
+    },
+    "translation": {
+      "n": 20,
+      "correctness": 1.4,
+      "instruction_following": 1.65,
+      "fluency": 2.95,
+      "language_consistency": 3.4,
+      "overall": 2
+    }
+  },
+  "qwen-instruct": {
+    "all": {
+      "n": 60,
+      "correctness": 2.2,
+      "instruction_following": 2.3,
+      "fluency": 3.12,
+      "language_consistency": 3.52,
+      "overall": 3.65
+    },
+    "qa": {
+      "n": 24,
+      "correctness": 2.33,
+      "instruction_following": 2.5,
+      "fluency": 3.17,
+      "language_consistency": 3.79,
+      "overall": 4
+    },
+    "reply_ur": {
+      "n": 30,
+      "correctness": 1.27,
+      "instruction_following": 1.4,
+      "fluency": 2.4,
+      "language_consistency": 2.5,
+      "overall": 1.73
+    },
+    "reply_en": {
+      "n": 30,
+      "correctness": 3.13,
+      "instruction_following": 3.2,
+      "fluency": 3.83,
+      "language_consistency": 4.53,
+      "overall": 5.57
+    },
+    "summarization": {
+      "n": 16,
+      "correctness": 2.75,
+      "instruction_following": 2.62,
+      "fluency": 3,
+      "language_consistency": 3.62,
+      "overall": 4.56
+    },
+    "translation": {
+      "n": 20,
+      "correctness": 1.6,
+      "instruction_following": 1.8,
+      "fluency": 3.15,
+      "language_consistency": 3.1,
+      "overall": 2.5
+    }
+  },
+  "sft-cpt70": {
+    "all": {
+      "n": 60,
+      "correctness": 2.15,
+      "instruction_following": 2.38,
+      "fluency": 3.22,
+      "language_consistency": 3.85,
+      "overall": 3.25
+    },
+    "qa": {
+      "n": 24,
+      "correctness": 2.25,
+      "instruction_following": 2.71,
+      "fluency": 3.25,
+      "language_consistency": 3.92,
+      "overall": 3.71
+    },
+    "reply_ur": {
+      "n": 30,
+      "correctness": 1.4,
+      "instruction_following": 1.57,
+      "fluency": 2.67,
+      "language_consistency": 3.17,
+      "overall": 1.53
+    },
+    "reply_en": {
+      "n": 30,
+      "correctness": 2.9,
+      "instruction_following": 3.2,
+      "fluency": 3.77,
+      "language_consistency": 4.53,
+      "overall": 4.97
+    },
+    "summarization": {
+      "n": 16,
+      "correctness": 3.06,
+      "instruction_following": 3.06,
+      "fluency": 3.56,
+      "language_consistency": 4.25,
+      "overall": 4.44
+    },
+    "translation": {
+      "n": 20,
+      "correctness": 1.3,
+      "instruction_following": 1.45,
+      "fluency": 2.9,
+      "language_consistency": 3.45,
+      "overall": 1.75
+    }
+  },
+  "qwen-base": {
+    "all": {
+      "n": 60,
+      "correctness": 2.03,
+      "instruction_following": 2.08,
+      "fluency": 2.13,
+      "language_consistency": 2.5,
+      "overall": 2.9
+    },
+    "qa": {
+      "n": 24,
+      "correctness": 2.67,
+      "instruction_following": 2.46,
+      "fluency": 1.88,
+      "language_consistency": 2.29,
+      "overall": 3.67
+    },
+    "reply_ur": {
+      "n": 30,
+      "correctness": 1,
+      "instruction_following": 1.1,
+      "fluency": 1.53,
+      "language_consistency": 1.77,
+      "overall": 1.13
+    },
+    "reply_en": {
+      "n": 30,
+      "correctness": 3.07,
+      "instruction_following": 3.07,
+      "fluency": 2.73,
+      "language_consistency": 3.23,
+      "overall": 4.67
+    },
+    "summarization": {
+      "n": 16,
+      "correctness": 2.38,
+      "instruction_following": 2.38,
+      "fluency": 2.44,
+      "language_consistency": 2.88,
+      "overall": 3.75
+    },
+    "translation": {
+      "n": 20,
+      "correctness": 1,
+      "instruction_following": 1.4,
+      "fluency": 2.2,
+      "language_consistency": 2.45,
+      "overall": 1.3
+    }
+  }
+}

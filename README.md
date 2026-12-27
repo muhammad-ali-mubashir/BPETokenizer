@@ -46,7 +46,20 @@ greedy decoding:
 | `sft-cpt70` | **100%** | 1.7% | 1.7% | **29.69** | **28.77** | 30.45 |
 
 Both fine-tuned models always reply in the requested language. Running CPT before SFT raises chrF++ on Urdu replies
-from 19.9 to 28.8.
+from 19.9 to 28.8, but most of that gain comes from summaries that copy the source. "Language consistency" checks only the script of a reply, not whether it makes sense.
+
+LLM-as-a-judge (Claude Sonnet 5.6, model names hidden, one pass, overall score out of 10):
+
+| Model | All 60 | Urdu replies | English replies |
+|---|---|---|---|
+| Qwen2.5-0.5B (base) | 2.90 | 1.13 | 4.67 |
+| Qwen2.5-0.5B-Instruct | 3.65 | 1.73 | 5.57 |
+| `sft-direct` | 3.38 | 1.40 | 5.37 |
+| `sft-cpt70` | 3.25 | 1.53 | 4.97 |
+
+The judge does not find CPT + SFT clearly better than SFT alone, and Urdu replies remain weak for every model.
+Scores are in [results/judge_grades.json](results/judge_grades.json). The full write-up is the
+[semester project report](report/semester_report.pdf).
 
 The first SFT checkpoints never stopped generating, and 65-75% of their replies looped until the length cap. The
 cause was the near-zero probability the base model gives the `<|im_end|>` stop token. Training the ChatML token
@@ -68,6 +81,8 @@ are in [results/generations](results/generations).
 Sources, licences and cleaning statistics are in [docs/DATA_CARD.md](docs/DATA_CARD.md). The tokenizer analysis is
 in [report/report.pdf](report/report.pdf).
 
+<!--HF-->Model weights: [merged](https://huggingface.co/bowserrx/qwen2.5-0.5b-urdu-english) and [LoRA adapter](https://huggingface.co/bowserrx/qwen2.5-0.5b-urdu-english-lora).<!--/HF-->
+
 ## Method (semester project)
 
 - **Data.**
@@ -87,7 +102,7 @@ in [report/report.pdf](report/report.pdf).
   - Perplexity on held-out text and English multiple-choice retention.
   - Generation on 60 curated prompts, scored with automatic metrics: language consistency, code-switching,
     repetition and chrF++.
-  - An optional LLM-as-a-judge pass.
+  - LLM-as-a-judge scoring of every reply on correctness, instruction following, fluency and language consistency.
 
 [docs/PROJECT.md](docs/PROJECT.md) covers the data sources, hyperparameters, compute and full pipeline.
 [docs/DECISION.md](docs/DECISION.md) lists every design decision with its reasons and the alternatives that were
@@ -109,7 +124,7 @@ bilingual/    semester project
   pipeline.sh   runs every experiment in order (resumable)
 results/      evaluation outputs, figures and model generations
 docs/         architecture, plan, decision log, data card, project overview
-report/       Assignment 1 report
+report/       Assignment 1 and semester project reports
 models/       trained tokenizer (urdu_bpe.merges)
 tests/        unit tests
 data/, runs/  generated data and checkpoints (not tracked)
